@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aiohttp-nano-pay"
+version = "0.1.0"
+description = "Nano (XNO) pay-per-request middleware for aiohttp.web, checked against your own Nano node"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+dependencies = ["aiohttp>=3.9"]
+keywords = ["aiohttp", "nano", "xno", "x402", "payments", "402"]
+classifiers = ["Framework :: AsyncIO", "License :: OSI Approved :: MIT License", "Programming Language :: Python :: 3"]
+
+[project.optional-dependencies]
+test = ["pytest", "pytest-aiohttp"]
+
+[project.urls]
+Source = "https://github.com/dhyabi2/aiohttp-nano-pay"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
